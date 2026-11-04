@@ -1,0 +1,18 @@
+{
+  "clockAdvanced": false,
+  "observedAt": "2026-10-14T06:29:05.155Z",
+  "results": [
+    {
+      "id": "task_ed0906f7-d5e0-4bd3-9c02-61eb9f6f2652",
+      "status": "paused",
+      "next_run_at": "2026-10-14T06:29:00.000Z",
+      "runsAfterWindow": 0
+    },
+    {
+      "id": "task_f5093276-f64d-476a-9e4a-2c38e51dfa4b",
+      "status": "deleted",
+      "next_run_at": "2026-10-14T06:29:00.000Z",
+      "runsAfterWindow": 0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "contentVersion": "v14",
+  "siteId": "appgprj_6acafc00f3888191864b6e27b2ee661d",
+  "siteVersion": 9,
+  "versionId": "appgprj_6acafc00f3888191864b6e27b2ee661d~appgver_30e3d3d87cd48191ab0fd57925cefa44",
+  "deploymentId": "appgdep_6aced0d0297c8191bd8cf53e60fe22a5",
+  "nativeStatus": "succeeded",
+  "environmentRevision": 4,
+  "sourceCommit": "7e1a7144241f08000fe2982744cac5663d228e2b",
+  "releasePackageSHA256": "67601c977e66ed320a126906223678dfaf6c75a2b93837156072163d8a55a86b",
+  "publisherChat": "6acec92a-6fe4-83ec-9ef9-3ffccec2c80b",
+  "url": "https://first-shift-academy.ruihong1109.chatgpt.site/platform.html",
+  "database": {
+    "binding": "DB",
+    "newTablesConfirmed": [
+      "report_jobs",
+      "role_attempts"
+    ]
+  },
+  "sourceHashesMatched": 41,
+  "legacySiteVersion": 9,
+  "legacyRedirectObservedInBrowser": true,
+  "browserHomeV14Observed": true,
+  "cloudHTTPVerification": {
+    "status": "blocked",
+    "httpStatus": 403,
+    "cloudflareCode": 1010,
+    "retried": false
+  },
+  "browserFunctionalAcceptance": {
+    "status": "passed",
+    "isolatedNewAccount": true,
+    "passed": [
+      "legacy_redirect_to_v14",
+      "register_email_account",
+      "explicit_guest_import",
+      "real_user_role_chat",
+      "exploration_proposal_and_reflection_save",
+      "diagnostic_100_four_waivers_zero_reads",
+      "scene_skip_and_replay",
+      "candidate_agent_read_notice_and_build_checklist",
+      "document_save_and_full_reload",
+      "logout_relogin_document_and_diagnostic_restore",
+      "import_region_disabled_during_request",
+      "conflicting_import_preserves_unsaved_question",
+      "new_account_successful_import_preserves_unsaved_question",
+      "successful_import_direct_chat_and_full_reload_restore"
+    ],
+    "agentRunId": "75b5dede-82b8-4661-afcc-ba106257c3ff",
+    "agentModel": "deepseek-flash",
+    "agentModelCalls": 3,
+    "existingUserDataModified": false,
+    "testAccountLoggedOut": true,
+    "isolatedNewAccountCount": 2
+  },
+  "initialSiteVersion": 8,
+  "initialDeploymentId": "appgdep_6acecb36338881919205c29e3a90e87c",
+  "patch": {
+    "localCommit": "cf2be123e032068069d3bb85d049ebc921ea8526",
+    "files": {
+      "public/platform.js": "38c2993c20c3a667424bee857b4958431eaf8cffda55ca4b9e98b0e0df876181",
+      "public/platform-release.json": "60b8dae313504662df093851a451d9800608df0dae6aca6e44808f05c2c1434a"
+    },
+    "nativeStatus": "succeeded"
+  }
+}

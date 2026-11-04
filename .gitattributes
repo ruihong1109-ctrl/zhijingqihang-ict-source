@@ -1,0 +1,16 @@
+.gitignore -export-ignore
+.tmp export-ignore
+**/.tmp export-ignore
+.openai export-ignore
+**/.openai export-ignore
+.netlify export-ignore
+**/.netlify export-ignore
+**/node_modules export-ignore
+**/.env export-ignore
+**/.env.local export-ignore
+**/.env.production export-ignore
+**/*.sqlite export-ignore
+**/*.sqlite-wal export-ignore
+**/*.sqlite-shm export-ignore
+**/*.log export-ignore
+design-system/review export-ignore

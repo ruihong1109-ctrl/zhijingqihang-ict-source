@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-10-14T09:36:24.745587+00:00",
+  "environment": "isolated local test account",
+  "tasks": [
+    {
+      "status": "deleted",
+      "revision": 4,
+      "updated_at": "2026-10-14T09:35:23.676Z"
+    }
+  ],
+  "runs": [
+    {
+      "trigger": "manual",
+      "status": "succeeded",
+      "started_at": "2026-10-14T07:43:59.593Z",
+      "finished_at": "2026-10-14T07:44:03.303Z"
+    },
+    {
+      "trigger": "scheduled",
+      "status": "succeeded",
+      "started_at": "2026-10-14T07:46:00.663Z",
+      "finished_at": "2026-10-14T07:46:05.261Z"
+    }
+  ],
+  "observations": [
+    "Paused at 15:48; edited to 16:00 while paused; still paused after page reload at 17:34. No new run across 16:00.",
+    "Two-click UI deletion completed at 17:35; previous run records retained.",
+    "Personal learning after reload showed submission revision19, 8 documents, current feedback and review history.",
+    "Report stage headings now Chinese and timestamps explicit Asia/Hong_Kong."
+  ]
+}

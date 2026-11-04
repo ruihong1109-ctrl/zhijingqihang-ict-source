@@ -1,0 +1,167 @@
+[
+  {
+    "file": "KKKKhazix__AIHOT__README.md",
+    "bytes": 13660,
+    "sha256": "48ec749c52ceb40c6b29e09347bece3122cca4090b5b493f9ddeabe67d221368"
+  },
+  {
+    "file": "KKKKhazix__AIHOT__metadata.json",
+    "bytes": 5868,
+    "sha256": "1bfd49fb8ea83f52ffa2fe7341d690a3e95738b3e3221edac2e49ad57c203a4d"
+  },
+  {
+    "file": "KKKKhazix__AIHOT__readme.json",
+    "bytes": 19643,
+    "sha256": "3de61f2d0caf02b708543cbc4a4fbcd9cf0d8a2d41b23cba4228bf934c7c2b6b"
+  },
+  {
+    "file": "KKKKhazix__AIHOT__root.json",
+    "bytes": 22725,
+    "sha256": "6f0af6496cce9c931e72ec3b8eef67b0450138e382948979af524bc45aebbebd"
+  },
+  {
+    "file": "README.md",
+    "bytes": 2729,
+    "sha256": "e479bad7a5bebfee344b6123ba6c8c71dfa014f56eb0034c7f7793969a0c89b0"
+  },
+  {
+    "file": "aihot-architecture.txt",
+    "bytes": 12378,
+    "sha256": "8afbf2cc05b7bb5d6dd3dc9fc7b5adfefb6b089f2c0ea908e91ce3a55fe84394"
+  },
+  {
+    "file": "aihot-docker.txt",
+    "bytes": 2802,
+    "sha256": "9cdc984f851938d9616ee1d5dfc8e3680b0f475daa9b144d6e6dfe7b25417e13"
+  },
+  {
+    "file": "aihot-license.txt",
+    "bytes": 1078,
+    "sha256": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea"
+  },
+  {
+    "file": "aihot-package.txt",
+    "bytes": 1290,
+    "sha256": "d8910d24dbb1675b8bb2a34e9079bde3555005e438a5a4315fcbef7c54897c2f"
+  },
+  {
+    "file": "aihot-site-package.txt",
+    "bytes": 582,
+    "sha256": "02bd130e76be9bfebed4af0e9559ea0cf36a197f09c43dc0932842cee1668fa0"
+  },
+  {
+    "file": "browser-observations.json",
+    "bytes": 2768,
+    "sha256": "da06be6305acbc537dea836927fc9ff95c66a764b2ef72bba62f320e0f1cdf15"
+  },
+  {
+    "file": "chatgpt-page-error-observed.jpg",
+    "bytes": 8287,
+    "sha256": "fadb0d1c1a2c8903d65eaf9ae7cd9f55391823224effe9f2ff0205b85280d454"
+  },
+  {
+    "file": "chatgpt-tasks.html",
+    "bytes": 9836,
+    "sha256": "c5862cc1078ee417c9ebd0ac538c940f4f07e9ae698fd6919bb08c7a6fb93b45"
+  },
+  {
+    "file": "github-candidates-summary.json",
+    "bytes": 1744,
+    "sha256": "4e26db2f6878565d55dcd193a9584905bddf9368e1329de736ab27a697fcbb4c"
+  },
+  {
+    "file": "lark-access-check.json",
+    "bytes": 725,
+    "sha256": "645304c1a43c9387c7cee185d2972dff481bcc53f16536d575955b737b648402"
+  },
+  {
+    "file": "newsroom-package.txt",
+    "bytes": 5054,
+    "sha256": "e4a85a9983766d205d01e4e487295b7357f12bb71cff8a7982fff1964d4a4f71"
+  },
+  {
+    "file": "normalization.json",
+    "bytes": 977,
+    "sha256": "9538319f3072100d0b56679a66aa48bcdf3fd89245ccffd7f26655170accc83d"
+  },
+  {
+    "file": "perplexity-login-required.jpg",
+    "bytes": 48049,
+    "sha256": "1ba1fd0e7bda2e04c853fae3f0a187c1fd40534a705af3b463864d6b29304b3f"
+  },
+  {
+    "file": "perplexity-tasks.html",
+    "bytes": 5565,
+    "sha256": "27b1bc20825ff49001c80f290f226a4788b2f86ccbd95140a8613ecb0a73ca18"
+  },
+  {
+    "file": "perplexity-unauthenticated-entry.jpg",
+    "bytes": 57335,
+    "sha256": "49a6d1e2b3560c39f68d52e95d426b966cd2298d4cad4f0f5a79a5f0bc347b10"
+  },
+  {
+    "file": "source-manifest.json",
+    "bytes": 4474,
+    "sha256": "991b0abe6457e414278a55524a4e21b05b52956fcb30dba22d45f231a11dd316"
+  },
+  {
+    "file": "vx78020329-creator__aihot-site__README.md",
+    "bytes": 2177,
+    "sha256": "93074a795b77a71406add5dad94c026d8c1a0ca0a23ca8b12881f2976eaa2b57"
+  },
+  {
+    "file": "vx78020329-creator__aihot-site__metadata.json",
+    "bytes": 6125,
+    "sha256": "b9598d61d9aa79e5a8504c7f8d7790d9599cdbb837a0a9a23b80b0b79fedd8cf"
+  },
+  {
+    "file": "vx78020329-creator__aihot-site__readme.json",
+    "bytes": 3922,
+    "sha256": "7290b10a0b80d39d0937d0852b3b3c26f9803937456f519d89efcfbf37e76437"
+  },
+  {
+    "file": "vx78020329-creator__aihot-site__root.json",
+    "bytes": 10910,
+    "sha256": "2427b59223d9de532ec7d1cdbeed4da47a789dc937c0150f81cc5df7a845c8c4"
+  },
+  {
+    "file": "workbuddy-automation.html",
+    "bytes": 60247,
+    "sha256": "86323ba4245688f92e92b0eefcd1fc29cea2ae86d12e9c55530078df8ebb7552"
+  },
+  {
+    "file": "workbuddy-enterprise.html",
+    "bytes": 29181,
+    "sha256": "92cc6a2ae7b24ee4fb5102f22af629638c9a930ac03564dcbc34138a73f75ad9"
+  },
+  {
+    "file": "workbuddy-mini.html",
+    "bytes": 19525,
+    "sha256": "50942d1d0fd233336bf6d0ecb73d8dfbebc1f80c63874ee1b720dc45f09c2cbd"
+  },
+  {
+    "file": "workbuddy-public-landing.jpg",
+    "bytes": 76293,
+    "sha256": "de0c1ace2c61f5e0664e6f5fcc9a5b612a606a415c22b475b52156101c705703"
+  },
+  {
+    "file": "xingfanxia__newsroom__README.md",
+    "bytes": 19046,
+    "sha256": "b5796a2b94d4c508ea29ff59831bb370ebf3151e63183c9a389302da0740e85c"
+  },
+  {
+    "file": "xingfanxia__newsroom__metadata.json",
+    "bytes": 5661,
+    "sha256": "22e264c2abe3f60502b871a7280c1b1c080a39a4673c7bbac7c86e98daa47cca"
+  },
+  {
+    "file": "xingfanxia__newsroom__readme.json",
+    "bytes": 27091,
+    "sha256": "15b0dc700482766c2f7bb932a24bbbb9283d91adcc81c24148a00763c12e7ba4"
+  },
+  {
+    "file": "xingfanxia__newsroom__root.json",
+    "bytes": 24909,
+    "sha256": "3bfa79abfd6842fb76f8b4b6fe5589206a6bdf82ebe8c44b67fcdc9849fd6875"
+  }
+]

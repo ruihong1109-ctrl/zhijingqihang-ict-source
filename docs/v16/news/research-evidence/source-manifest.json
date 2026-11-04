@@ -1,0 +1,127 @@
+[
+  {
+    "id": "chatgpt-tasks",
+    "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "status": "403",
+    "effective_url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+    "exit": 0,
+    "file": "chatgpt-tasks.html",
+    "captured_at": "2026-10-14T03:03:23.330682+00:00",
+    "bytes": 9836,
+    "error": ""
+  },
+  {
+    "id": "workbuddy-automation",
+    "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Automation-Guide",
+    "status": "200",
+    "effective_url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Automation-Guide",
+    "exit": 0,
+    "file": "workbuddy-automation.html",
+    "captured_at": "2026-10-14T03:03:24.110664+00:00",
+    "bytes": 60247,
+    "error": "",
+    "originalBytes": 60259,
+    "normalization": "trailing whitespace removed; original hash in normalization.json"
+  },
+  {
+    "id": "workbuddy-mini",
+    "url": "https://www.codebuddy.cn/docs/workbuddymini/features/Auto",
+    "status": "200",
+    "effective_url": "https://www.codebuddy.cn/docs/workbuddymini/features/Auto",
+    "exit": 0,
+    "file": "workbuddy-mini.html",
+    "captured_at": "2026-10-14T03:03:23.425982+00:00",
+    "bytes": 19525,
+    "error": "",
+    "originalBytes": 19537,
+    "normalization": "trailing whitespace removed; original hash in normalization.json"
+  },
+  {
+    "id": "workbuddy-enterprise",
+    "url": "https://cloud.tencent.cn/document/product/1831/138797",
+    "status": "200",
+    "effective_url": "https://cloud.tencent.cn/document/product/1831/138797",
+    "exit": 0,
+    "file": "workbuddy-enterprise.html",
+    "captured_at": "2026-10-14T03:03:25.622924+00:00",
+    "bytes": 29181,
+    "error": ""
+  },
+  {
+    "id": "perplexity-tasks",
+    "url": "https://www.perplexity.ai/help-center/en/articles/11521526-perplexity-tasks",
+    "status": "403",
+    "effective_url": "https://www.perplexity.ai/help-center/en/articles/11521526-perplexity-tasks",
+    "exit": 0,
+    "file": "perplexity-tasks.html",
+    "captured_at": "2026-10-14T03:03:23.634150+00:00",
+    "bytes": 5565,
+    "error": ""
+  },
+  {
+    "id": "aihot-license",
+    "url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/LICENSE",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/LICENSE",
+    "exit": 0,
+    "file": "aihot-license.txt",
+    "captured_at": "2026-10-14T03:03:26.991890+00:00",
+    "bytes": 1078,
+    "error": ""
+  },
+  {
+    "id": "aihot-package",
+    "url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/package.json",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/package.json",
+    "exit": 0,
+    "file": "aihot-package.txt",
+    "captured_at": "2026-10-14T03:03:27.168344+00:00",
+    "bytes": 1290,
+    "error": ""
+  },
+  {
+    "id": "aihot-architecture",
+    "url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docs/architecture.md",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docs/architecture.md",
+    "exit": 0,
+    "file": "aihot-architecture.txt",
+    "captured_at": "2026-10-14T03:03:27.132004+00:00",
+    "bytes": 12378,
+    "error": ""
+  },
+  {
+    "id": "aihot-docker",
+    "url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docker-compose.yml",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docker-compose.yml",
+    "exit": 0,
+    "file": "aihot-docker.txt",
+    "captured_at": "2026-10-14T03:03:27.453937+00:00",
+    "bytes": 2802,
+    "error": ""
+  },
+  {
+    "id": "newsroom-package",
+    "url": "https://raw.githubusercontent.com/xingfanxia/newsroom/main/package.json",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/xingfanxia/newsroom/main/package.json",
+    "exit": 0,
+    "file": "newsroom-package.txt",
+    "captured_at": "2026-10-14T03:03:27.555640+00:00",
+    "bytes": 5054,
+    "error": ""
+  },
+  {
+    "id": "aihot-site-package",
+    "url": "https://raw.githubusercontent.com/vx78020329-creator/aihot-site/main/package.json",
+    "status": "200",
+    "effective_url": "https://raw.githubusercontent.com/vx78020329-creator/aihot-site/main/package.json",
+    "exit": 0,
+    "file": "aihot-site-package.txt",
+    "captured_at": "2026-10-14T03:03:27.895774+00:00",
+    "bytes": 582,
+    "error": ""
+  }
+]

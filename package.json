@@ -1,0 +1,23 @@
+{
+  "name": "first-shift-platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server-platform.mjs",
+    "setup": "node scripts/setup-local.mjs",
+    "config:check": "node --env-file-if-exists=.env scripts/check-local-config.mjs",
+    "source:check": "node scripts/source-safety.mjs",
+    "source:package": "node scripts/package-submission.mjs",
+    "check": "node scripts/verify.mjs --syntax",
+    "test": "node scripts/verify.mjs --all",
+    "test:legacy": "node scripts/verify.mjs --legacy",
+    "test:v09": "node scripts/verify.mjs --v09",
+    "preview": "node scripts/start-preview.mjs",
+    "start:legacy": "node server.mjs",
+    "test:platform": "node --test tests/platform-api.test.mjs tests/platform-agent.test.mjs",
+    "prepare:hosting": "node scripts/prepare-platform-hosting.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

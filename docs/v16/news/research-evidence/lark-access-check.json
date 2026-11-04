@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-14T03:04:30.808714+00:00",
+  "scope": "本人定时任务 PRD 标题关键词限定只读检索",
+  "cli_found": false,
+  "result": "本次未执行云端搜索或读取：当前PATH及常见安装位置未发现lark-cli，无已可调用飞书连接器。未启用旧账号、未扩大授权、未读取项目外知识库。",
+  "prd_status": "missing_unverified",
+  "queries_planned": [
+    "定时任务",
+    "自动化 PRD",
+    "定时简报"
+  ],
+  "commands_planned": [
+    "lark-cli drive +search --query 定时任务 --only-title --mine --as user",
+    "lark-cli docs +fetch --doc <匹配且确认本人文档> --as user"
+  ],
+  "private_prd_read_count": 0,
+  "old_identity_used": false
+}

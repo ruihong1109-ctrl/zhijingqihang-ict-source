@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-14",
+  "sourceCommit": "f572276",
+  "releaseRecordCommit": "1d09593",
+  "sitesVersion": 16,
+  "environmentRevision": 6,
+  "cloudCommit": "9188836327961b48f5ec549acacaa1b80c162378",
+  "deploymentId": "appgdep_6acf6794e95c8191a3832b8301eab773",
+  "screenshots": [
+    {
+      "file": "welcome-sites16.jpg",
+      "environment": "public Sites16 env6",
+      "purpose": "介绍页窄视口实拍，仅作局部特写或验收证据",
+      "sha256": "efa908f2191412813764cfb2afd19aad6fb32a17e69a3097935a85402c7a8e7e",
+      "bytes": 46039,
+      "width": 545,
+      "height": 853,
+      "visuallyInspected": true,
+      "actualFormat": "JPEG",
+      "exportFile": "welcome-sites16.jpg"
+    },
+    {
+      "file": "learning-relogin.png",
+      "environment": "public Sites12 env5",
+      "purpose": "重新登录后恢复8份文档及版本19提交",
+      "sha256": "16e9f6bebb8d8a4a289266de492693cdefdb0cac81ffd8aa868853fec07b4f29",
+      "bytes": 50204,
+      "width": 1280,
+      "height": 720,
+      "visuallyInspected": true,
+      "actualFormat": "JPEG",
+      "exportFile": "learning-relogin.jpg"
+    },
+    {
+      "file": "scheduled-brief.png",
+      "environment": "public Sites15 env6, historical run from Sites14",
+      "purpose": "真实自然运行历史、资讯不足和原始出处",
+      "sha256": "89eb5f09bec9600424f937c1a5bef2cd9db92428b8512dd504166d05dedd7f2f",
+      "bytes": 59340,
+      "width": 545,
+      "height": 853,
+      "visuallyInspected": true,
+      "actualFormat": "JPEG",
+      "exportFile": "scheduled-brief.jpg"
+    }
+  ],
+  "publicJourneyEvidence": "PUBLIC-ACCEPTANCE.md",
+  "naturalSchedulerEvidence": "CLOUD-SCHEDULER-ACCEPTANCE.md",
+  "localBoundaryEvidence": "BOUNDARY-ACCEPTANCE.md",
+  "notFinalVideoAssets": true
+}

@@ -1,0 +1,296 @@
+{
+  "environment": "isolated local SQLite; synthetic QA account",
+  "productionPublished": false,
+  "verification": {
+    "at": "2026-10-14T06:09:02.748Z",
+    "node": "v24.19.0",
+    "groups": 117,
+    "passed": true
+  },
+  "wallClock": {
+    "clockAdvanced": false,
+    "runs": [
+      {
+        "id": "run_0e304c94-ff62-485a-8979-95b61659eabb",
+        "trigger": "manual",
+        "status": "succeeded",
+        "occurrence_at": "2026-10-14T03:33:53.811Z",
+        "started_at": "2026-10-14T03:33:53.811Z",
+        "finished_at": "2026-10-14T03:33:58.249Z",
+        "brief_id": "brief_47e28352-e964-4ab7-8798-cbfdbda62dcc",
+        "error": null
+      },
+      {
+        "id": "run_b6484657-6439-4a69-8271-3b3a07c6552b",
+        "trigger": "scheduled",
+        "status": "failed",
+        "occurrence_at": "2026-10-14T03:44:00.000Z",
+        "started_at": "2026-10-14T03:44:00.321Z",
+        "finished_at": "2026-10-14T03:44:04.600Z",
+        "brief_id": null,
+        "error": {
+          "code": "SOURCE_REFERENCE_INVALID",
+          "message": "模型简报包含缺失或未核验来源，请重试。"
+        }
+      },
+      {
+        "id": "run_4a0252db-b954-4ff5-9cd9-aae2ec35ae06",
+        "trigger": "scheduled",
+        "status": "failed",
+        "occurrence_at": "2026-10-14T06:10:00.000Z",
+        "started_at": "2026-10-14T06:10:00.619Z",
+        "finished_at": "2026-10-14T06:10:05.430Z",
+        "brief_id": null,
+        "error": {
+          "code": "SOURCE_REFERENCE_INVALID",
+          "message": "模型简报包含缺失或未核验来源，请重试。"
+        }
+      },
+      {
+        "id": "run_0a387959-b289-45b6-ac90-5a518c636e68",
+        "trigger": "scheduled",
+        "status": "succeeded",
+        "occurrence_at": "2026-10-14T06:19:00.000Z",
+        "started_at": "2026-10-14T06:19:00.292Z",
+        "finished_at": "2026-10-14T06:19:04.958Z",
+        "brief_id": "brief_ec46cfed-2bea-4c17-bc87-60dc16af101e",
+        "error": null
+      }
+    ],
+    "successfulBrief": {
+      "items": [
+        {
+          "id": "huggingface:LiquidAI/lfm25-24b-a2b",
+          "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+          "publishedAt": "2026-10-13T17:05:48.000Z"
+        }
+      ],
+      "model": {
+        "id": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 2729,
+          "completion_tokens": 434,
+          "total_tokens": 3163,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2729
+        }
+      },
+      "trace": [
+        {
+          "type": "tool",
+          "tool": "search_news",
+          "status": "failed",
+          "sourceId": "arxiv-ai",
+          "url": "https://rss.arxiv.org/rss/cs.AI",
+          "startedAt": "2026-10-14T06:19:00.296Z",
+          "finishedAt": "2026-10-14T06:19:00.467Z",
+          "error": {
+            "code": "SOURCE_TOO_LARGE",
+            "message": "资讯源内容超过读取上限。"
+          }
+        },
+        {
+          "type": "tool",
+          "tool": "search_news",
+          "status": "success",
+          "sourceId": "huggingface",
+          "url": "https://huggingface.co/blog/feed.xml",
+          "startedAt": "2026-10-14T06:19:00.467Z",
+          "finishedAt": "2026-10-14T06:19:00.811Z",
+          "count": 150,
+          "window": {
+            "from": "2026-10-13T06:19:00.292Z",
+            "to": "2026-10-14T06:19:00.292Z"
+          },
+          "contentHash": "19720988bf51b032bb063563a56417843afceca99d732a2499814133010ad6b7"
+        },
+        {
+          "type": "tool",
+          "tool": "deduplicate_news",
+          "status": "success",
+          "inputCount": 1,
+          "excludedCount": 0,
+          "resultCount": 1
+        },
+        {
+          "type": "tool",
+          "tool": "read_news",
+          "status": "success",
+          "sourceId": "huggingface",
+          "itemId": "huggingface:LiquidAI/lfm25-24b-a2b",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+          "startedAt": "2026-10-14T06:19:00.814Z",
+          "finishedAt": "2026-10-14T06:19:01.151Z",
+          "chars": 8000,
+          "contentHash": "5c11ec5e0ea7b979d0dcbefe3e5d6576153e6800e36f6d6734deb9d1f4166a00"
+        },
+        {
+          "type": "model",
+          "status": "success",
+          "model": "deepseek-flash",
+          "startedAt": "2026-10-14T06:19:01.152Z",
+          "finishedAt": "2026-10-14T06:19:04.957Z",
+          "usage": {
+            "prompt_tokens": 2729,
+            "completion_tokens": 434,
+            "total_tokens": 3163
+          }
+        }
+      ],
+      "window": {
+        "from": "2026-10-13T06:19:00.292Z",
+        "to": "2026-10-14T06:19:00.292Z",
+        "hours": 24,
+        "timezone": "Asia/Hong_Kong"
+      }
+    }
+  },
+  "roleReviews": [
+    {
+      "id": "9260d890-1e13-4cc5-bf70-b2ce0443a758",
+      "role": "mentor",
+      "status": "succeeded",
+      "saved_revision": 12,
+      "model": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 2047,
+          "completion_tokens": 521,
+          "total_tokens": 2568,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2047
+        }
+      }
+    },
+    {
+      "id": "f59cf30e-9b7e-4ac8-967f-9dcb3a711f59",
+      "role": "developer",
+      "status": "succeeded",
+      "saved_revision": 12,
+      "model": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 2799,
+          "completion_tokens": 1561,
+          "total_tokens": 4360,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2799
+        }
+      }
+    },
+    {
+      "id": "63744db1-a489-4848-80bf-4259351cb2ed",
+      "role": "designer",
+      "status": "succeeded",
+      "saved_revision": 12,
+      "model": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 2799,
+          "completion_tokens": 817,
+          "total_tokens": 3616,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 2799
+        }
+      }
+    },
+    {
+      "id": "0d95bd82-82fb-4e17-8af2-540fe4c031bb",
+      "role": "developer",
+      "status": "succeeded",
+      "saved_revision": 23,
+      "model": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 5501,
+          "completion_tokens": 1310,
+          "total_tokens": 6811,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 5501
+        }
+      }
+    },
+    {
+      "id": "f6efc249-90fa-405f-a27d-f7a23867177d",
+      "role": "mentor",
+      "status": "succeeded",
+      "saved_revision": 28,
+      "model": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "usage": {
+          "prompt_tokens": 6195,
+          "completion_tokens": 115,
+          "total_tokens": 6310,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 6195
+        }
+      }
+    }
+  ],
+  "portfolio": {
+    "environment": "isolated local synthetic QA",
+    "currentRevision": 29,
+    "stage": "portfolio",
+    "docKeys": [
+      "research",
+      "competition",
+      "decision",
+      "prd",
+      "review",
+      "acceptance",
+      "iteration",
+      "retro"
+    ],
+    "latestDraftContainsRevisionNote": true,
+    "receipts": [
+      {
+        "id": "77426196-8a66-426f-8546-93b983049aed",
+        "saved_revision": 28,
+        "created_at": "2026-10-14T06:30:43.681Z"
+      }
+    ],
+    "priorSubmissionPreserved": true
+  },
+  "negativeWallClock": {
+    "clockAdvanced": false,
+    "observedAt": "2026-10-14T06:29:05.155Z",
+    "results": [
+      {
+        "id": "task_ed0906f7-d5e0-4bd3-9c02-61eb9f6f2652",
+        "status": "paused",
+        "next_run_at": "2026-10-14T06:29:00.000Z",
+        "runsAfterWindow": 0
+      },
+      {
+        "id": "task_f5093276-f64d-476a-9e4a-2c38e51dfa4b",
+        "status": "deleted",
+        "next_run_at": "2026-10-14T06:29:00.000Z",
+        "runsAfterWindow": 0
+      }
+    ]
+  }
+}

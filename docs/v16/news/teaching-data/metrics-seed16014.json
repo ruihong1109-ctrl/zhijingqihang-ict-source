@@ -1,0 +1,43 @@
+{
+  "period": {
+    "start": "2026-09-14",
+    "end": "2026-09-27",
+    "days": 14,
+    "timezone": "Asia/Hong_Kong"
+  },
+  "sample": 120,
+  "visits": {
+    "numerator": 1148,
+    "denominator": 1148
+  },
+  "morning": {
+    "numerator": 505,
+    "denominator": 1148,
+    "rate": 0.43989547038327526
+  },
+  "repeat": {
+    "numerator": 46,
+    "denominator": 120,
+    "rate": 0.38333333333333336
+  },
+  "missed": {
+    "numerator": 106,
+    "denominator": 120,
+    "rate": 0.8833333333333333
+  },
+  "notification": {
+    "numerator": 40,
+    "denominator": 120,
+    "rate": 0.3333333333333333
+  },
+  "conditional": {
+    "numerator": 44,
+    "denominator": 120,
+    "rate": 0.36666666666666664
+  },
+  "refused": {
+    "numerator": 36,
+    "denominator": 120,
+    "rate": 0.3
+  }
+}

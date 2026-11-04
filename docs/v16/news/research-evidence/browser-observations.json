@@ -1,0 +1,74 @@
+{
+  "observed_on": "2026-10-14",
+  "timezone": "Asia/Hong_Kong",
+  "method": "Browser skill; Node REPL browser-client; independent in-app tabs; read-only; no scheduled task or message created",
+  "redaction": "No account names, tailored recommendations, existing private task contents, internal links or auth tokens are stored.",
+  "observations": [
+    {
+      "product": "ChatGPT",
+      "url": "https://chatgpt.com/scheduled",
+      "tab_id": "1",
+      "authentication": "existing signed-in session observed",
+      "verified": [
+        "定时任务侧栏入口",
+        "任务搜索、新建、筛选、即将执行、空任务列表",
+        "设置定时任务面板：说明、重复执行开关、重复计划、时间、结束重复、高级、取消、创建",
+        "默认时间明确显示香港时间09:00；创建按钮在说明为空时disabled",
+        "重复计划可见每天、工作日、每周、每月、自定义"
+      ],
+      "unverified": [
+        "自然语言发送后的实际理解与确认",
+        "创建成功和执行结果",
+        "暂停/编辑/删除操作",
+        "定时任务执行失败提示"
+      ],
+      "incident": "观察后页面出现ChatGPT遇到了问题；一次重试恢复首页与定时任务页。仅页面错误，不是已创建任务的执行错误。",
+      "screenshot": "chatgpt-page-error-observed.jpg"
+    },
+    {
+      "product": "WorkBuddy",
+      "url": "https://www.workbuddy.cn/work/",
+      "tab_id": "2",
+      "authentication": "public landing; Login visible; task console not accessed",
+      "verified": [
+        "WorkBuddy真实官方名称与产品落地页",
+        "公开登录与文档入口"
+      ],
+      "unverified": [
+        "登录后自动化入口",
+        "创建/时间确认/执行结果",
+        "编辑/暂停/删除/失败提示"
+      ],
+      "screenshot": "workbuddy-public-landing.jpg"
+    },
+    {
+      "product": "Perplexity Computer",
+      "url": "https://www.perplexity.ai/computer/automations",
+      "tab_id": "3",
+      "authentication": "not signed in; create opens login required dialog",
+      "verified": [
+        "公开自动化导航、创建入口、行业新闻摘要模板",
+        "创建入口弹出登录以使用自动化"
+      ],
+      "unverified": [
+        "登录后自然语言创建、时间确认",
+        "执行结果、管理、暂停/编辑/删除",
+        "真实失败恢复"
+      ],
+      "screenshots": [
+        "perplexity-unauthenticated-entry.jpg",
+        "perplexity-login-required.jpg"
+      ]
+    }
+  ],
+  "cleanup": {
+    "status": "completed",
+    "closed_owned_tabs": [
+      "1",
+      "2",
+      "3"
+    ],
+    "time": "2026-10-14T03:14:26.647032+00:00",
+    "retained_tabs": []
+  }
+}

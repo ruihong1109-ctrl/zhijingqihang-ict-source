@@ -1,0 +1,25 @@
+/* Account-owned news project records, composed inside the existing learning page. */
+.news-learning { margin-block: 28px; padding: 28px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); min-width: 0; }
+.news-learning > h2 { margin: 0 0 8px; font-size: 24px; }
+.news-learning > p { color: var(--muted); margin-bottom: 20px; }
+.news-learning dl { display: grid; grid-template-columns: minmax(100px, 1fr) minmax(0, 3fr); margin: 20px 0; }
+.news-learning dt, .news-learning dd { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.news-learning dt { color: var(--muted); }
+.news-learning > a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; margin-top: 16px; border-radius: 8px; background: var(--brand); color: var(--paper); text-decoration: none; }
+.news-learning > a:hover { background: var(--brand-hover); }
+.news-learning h3 { margin: 18px 0 12px; font-size: 19px; }
+.news-learning h4 { margin: 16px 0 8px; font-size: 16px; }
+.news-learning h5 { margin: 12px 0 6px; font-size: 14px; color: var(--muted); }
+.news-learning pre { margin: 12px 0; padding: 18px; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.8; background: var(--canvas); border-radius: 8px; }
+.news-learning ul { padding-left: 22px; }
+.news-learning li { margin-block: 8px; }
+.news-learning article + article { padding-top: 16px; border-top: 1px solid var(--line); }
+.news-learning details { margin-block: 12px; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.news-learning summary { min-height: 44px; padding-block: 10px; cursor: pointer; overflow-wrap: anywhere; }
+.news-learning :is(a, summary):focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; }
+@media (max-width: 600px) {
+  .news-learning { padding: 20px 16px; }
+  .news-learning > h2 { font-size: 21px; }
+  .news-learning dl { grid-template-columns: minmax(85px, 1fr) minmax(0, 2fr); gap: 0 12px; }
+  .news-learning pre { padding: 12px; font-size: 14px; }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "固定seed教学模拟；不属于真实用户研究或线上成效",
+  "seed": 16014,
+  "generator": "dist/platform-news-data.js:createTeachingDataset",
+  "period": {
+    "start": "2026-09-14",
+    "end": "2026-09-27",
+    "days": 14,
+    "timezone": "Asia/Hong_Kong"
+  },
+  "users": 120,
+  "events": 3537,
+  "sha256": {
+    "dataset-seed16014.json": "4fce04771f6bfd7197924281c41b7a47df4c9830cb791d6cbd8ff1ab97ec5fd6",
+    "events-seed16014.csv": "e8a2f6abe01a80b2a71edac484bfb5b32e71c05c1e749fba782cddf84aa79a04",
+    "metrics-seed16014.json": "bd8f34977571040533f17675b9320d4f786d3c42ab5127f8fd9a97381fe3ed5d"
+  }
+}

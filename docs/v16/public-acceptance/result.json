@@ -1,0 +1,46 @@
+{
+  "environment": "public Sites12 env5, isolated synthetic learner",
+  "date": "2026-10-14",
+  "sourceCommit": "6056104",
+  "cloudCommit": "1a7fce94d0c263f5a0ba39cc928035da9119e85a",
+  "submission": {
+    "id": "a8dc3457-9065-4167-838d-9b30d15a2a76",
+    "revision": 19,
+    "displayTime": "2026-10-14 18:00:57 Asia/Hong_Kong"
+  },
+  "documentCount": 8,
+  "walkthroughCount": 1,
+  "reviewIds": [
+    "561b5639-2e8d-46dc-a902-6a0eaa7e2b82",
+    "897fb833-9a09-4fa1-9fd8-7b7e1b4603ca"
+  ],
+  "manualRunId": "run_2f5e501f-49dc-4e18-85a5-1d83dcc5a52f",
+  "manualStatus": "succeeded",
+  "briefStatus": "insufficient_news",
+  "taskState": "paused; GUI edit from 10:00 to 11:00 preserved pause",
+  "scheduledCount": 0,
+  "scheduler": "not configured at this acceptance",
+  "evidenceMethod": "actual Browser UI; no injected browser state",
+  "logoutReloginRecovery": {
+    "verified": true,
+    "documentCount": 8,
+    "revision": 19,
+    "submissionState": "current revision submitted",
+    "onboardingRepeated": false
+  },
+  "cloudNaturalExecution": {
+    "verified": true,
+    "sitesVersion": 14,
+    "environmentRevision": 6,
+    "scheduleId": "Automation_c72b9a3c4cf08191a3df3191a854b443",
+    "scheduledRunId": "run_3bcbe8d4-cc60-474e-8f5d-424682a0d927",
+    "scanServerTime": "2026-10-14T11:00:20.025Z",
+    "claimed": 1,
+    "completed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "pageWasBlank": true,
+    "testTaskPausedAfterVerification": true,
+    "briefStatus": "insufficient_news"
+  }
+}

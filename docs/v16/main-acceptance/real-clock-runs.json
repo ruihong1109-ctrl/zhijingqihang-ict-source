@@ -1,0 +1,23 @@
+{
+  "environment": "isolated local synthetic account; server timer, not hosted acceptance",
+  "runs": [
+    {
+      "id": "run_a8fe21e8-3aaf-4302-8c32-7ac1bdd2a506",
+      "trigger": "manual",
+      "status": "succeeded",
+      "occurrence_at": "2026-10-14T07:43:59.593Z",
+      "started_at": "2026-10-14T07:43:59.593Z",
+      "finished_at": "2026-10-14T07:44:03.303Z",
+      "brief_id": "brief_1d7650fe-6e9c-412b-b378-15221b7a6ae8"
+    },
+    {
+      "id": "run_151bc12b-eb68-4fd1-817d-9ff1cf587197",
+      "trigger": "scheduled",
+      "status": "succeeded",
+      "occurrence_at": "2026-10-14T07:46:00.000Z",
+      "started_at": "2026-10-14T07:46:00.663Z",
+      "finished_at": "2026-10-14T07:46:05.261Z",
+      "brief_id": "brief_ee50de86-3851-4a4c-bcc6-02d7685e3205"
+    }
+  ]
+}

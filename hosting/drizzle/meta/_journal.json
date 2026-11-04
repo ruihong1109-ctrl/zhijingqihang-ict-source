@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1791685149897,
+      "tag": "0000_platform_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1791687832621,
+      "tag": "0001_platform_revision_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1791692000002,
+      "tag": "0002_auth_v13",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1791692000003,
+      "tag": "0003_exams_v13",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1791692000004,
+      "tag": "0004_question_seeds",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1791909000005,
+      "tag": "0005_v14_reliable_feedback",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1791948689604,
+      "tag": "0006_v16_news_training",
+      "breakpoints": true
+    }
+  ]
+}

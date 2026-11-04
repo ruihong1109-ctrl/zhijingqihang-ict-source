@@ -1,0 +1,466 @@
+[
+  {
+    "name": ".claude",
+    "path": ".claude",
+    "sha": "3acc195244799bbb6391479eb55fdbd5584a26e2",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.claude?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/.claude",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/3acc195244799bbb6391479eb55fdbd5584a26e2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.claude?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/3acc195244799bbb6391479eb55fdbd5584a26e2",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/.claude"
+    }
+  },
+  {
+    "name": ".dockerignore",
+    "path": ".dockerignore",
+    "sha": "f9cda2a02e1e0abb5d630007dcc4f1e86141c00c",
+    "size": 124,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.dockerignore?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/.dockerignore",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/f9cda2a02e1e0abb5d630007dcc4f1e86141c00c",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/.dockerignore",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.dockerignore?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/f9cda2a02e1e0abb5d630007dcc4f1e86141c00c",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/.dockerignore"
+    }
+  },
+  {
+    "name": ".env.example",
+    "path": ".env.example",
+    "sha": "fac9e7ac08abeae2ab3051348a2d2e992773bdbb",
+    "size": 8254,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.env.example?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/.env.example",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/fac9e7ac08abeae2ab3051348a2d2e992773bdbb",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/.env.example",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.env.example?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/fac9e7ac08abeae2ab3051348a2d2e992773bdbb",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/.env.example"
+    }
+  },
+  {
+    "name": ".github",
+    "path": ".github",
+    "sha": "26831507863b8defeedb394c74e257530bfec379",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.github?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/.github",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/26831507863b8defeedb394c74e257530bfec379",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.github?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/26831507863b8defeedb394c74e257530bfec379",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/.github"
+    }
+  },
+  {
+    "name": ".gitignore",
+    "path": ".gitignore",
+    "sha": "847295238289038226b19f227f97350ebaac235c",
+    "size": 255,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.gitignore?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/.gitignore",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/847295238289038226b19f227f97350ebaac235c",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/.gitignore",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/.gitignore?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/847295238289038226b19f227f97350ebaac235c",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/.gitignore"
+    }
+  },
+  {
+    "name": "AGENTS.md",
+    "path": "AGENTS.md",
+    "sha": "3bdad6de17b1c91628ef51ea853f916819acc415",
+    "size": 6324,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/AGENTS.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/AGENTS.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/3bdad6de17b1c91628ef51ea853f916819acc415",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/AGENTS.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/AGENTS.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/3bdad6de17b1c91628ef51ea853f916819acc415",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/AGENTS.md"
+    }
+  },
+  {
+    "name": "CLAUDE.md",
+    "path": "CLAUDE.md",
+    "sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "size": 11,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/CLAUDE.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/CLAUDE.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/CLAUDE.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/CLAUDE.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/CLAUDE.md"
+    }
+  },
+  {
+    "name": "CONTRIBUTING.md",
+    "path": "CONTRIBUTING.md",
+    "sha": "08bbef0c1a3b57b0d94f1b2f5cd6aede890fef22",
+    "size": 4351,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/CONTRIBUTING.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/CONTRIBUTING.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/08bbef0c1a3b57b0d94f1b2f5cd6aede890fef22",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/CONTRIBUTING.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/CONTRIBUTING.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/08bbef0c1a3b57b0d94f1b2f5cd6aede890fef22",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/CONTRIBUTING.md"
+    }
+  },
+  {
+    "name": "Dockerfile",
+    "path": "Dockerfile",
+    "sha": "04637df8948a87dbf33686e5830de6b7531728ef",
+    "size": 1187,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/Dockerfile?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/Dockerfile",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/04637df8948a87dbf33686e5830de6b7531728ef",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/Dockerfile",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/Dockerfile?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/04637df8948a87dbf33686e5830de6b7531728ef",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/Dockerfile"
+    }
+  },
+  {
+    "name": "LICENSE",
+    "path": "LICENSE",
+    "sha": "2d848c9f3fed5317d59e0b88cafa289b42a29d2d",
+    "size": 1078,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/LICENSE?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/LICENSE",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/2d848c9f3fed5317d59e0b88cafa289b42a29d2d",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/LICENSE",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/LICENSE?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/2d848c9f3fed5317d59e0b88cafa289b42a29d2d",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/LICENSE"
+    }
+  },
+  {
+    "name": "NOTICE",
+    "path": "NOTICE",
+    "sha": "dc992eb2bf97931e00a4c6618b8aa207cd1514f7",
+    "size": 570,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/NOTICE?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/NOTICE",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/dc992eb2bf97931e00a4c6618b8aa207cd1514f7",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/NOTICE",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/NOTICE?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/dc992eb2bf97931e00a4c6618b8aa207cd1514f7",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/NOTICE"
+    }
+  },
+  {
+    "name": "README.en.md",
+    "path": "README.en.md",
+    "sha": "3169c9c44bf39dbc8dea18be0e59330103f8478c",
+    "size": 16055,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/README.en.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/README.en.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/3169c9c44bf39dbc8dea18be0e59330103f8478c",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/README.en.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/README.en.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/3169c9c44bf39dbc8dea18be0e59330103f8478c",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/README.en.md"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "d58561263724a3abe9a47df7650972c2c1547952",
+    "size": 13660,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/README.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/README.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/d58561263724a3abe9a47df7650972c2c1547952",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/README.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/d58561263724a3abe9a47df7650972c2c1547952",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/README.md"
+    }
+  },
+  {
+    "name": "SECURITY.md",
+    "path": "SECURITY.md",
+    "sha": "c53c0f4295e5065599b00247ce4e6a39ad974a34",
+    "size": 1042,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/SECURITY.md?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/SECURITY.md",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/c53c0f4295e5065599b00247ce4e6a39ad974a34",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/SECURITY.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/SECURITY.md?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/c53c0f4295e5065599b00247ce4e6a39ad974a34",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/SECURITY.md"
+    }
+  },
+  {
+    "name": "apps",
+    "path": "apps",
+    "sha": "829ec3167a99544bf8e7e802e7062d3cd8d973d8",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/apps?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/apps",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/829ec3167a99544bf8e7e802e7062d3cd8d973d8",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/apps?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/829ec3167a99544bf8e7e802e7062d3cd8d973d8",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/apps"
+    }
+  },
+  {
+    "name": "assets",
+    "path": "assets",
+    "sha": "c478a5a2bb4423dd27e060bc29d7e492f1b191f2",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/assets?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/assets",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/c478a5a2bb4423dd27e060bc29d7e492f1b191f2",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/assets?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/c478a5a2bb4423dd27e060bc29d7e492f1b191f2",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/assets"
+    }
+  },
+  {
+    "name": "database",
+    "path": "database",
+    "sha": "e9e36ec07d8eebeba73b7ae6b76ef96294fe8f85",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/database?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/database",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/e9e36ec07d8eebeba73b7ae6b76ef96294fe8f85",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/database?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/e9e36ec07d8eebeba73b7ae6b76ef96294fe8f85",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/database"
+    }
+  },
+  {
+    "name": "deploy",
+    "path": "deploy",
+    "sha": "7670cc3016b9d8e994b0722b614c28ee7d5247f4",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/deploy?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/deploy",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/7670cc3016b9d8e994b0722b614c28ee7d5247f4",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/deploy?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/7670cc3016b9d8e994b0722b614c28ee7d5247f4",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/deploy"
+    }
+  },
+  {
+    "name": "docker-compose.yml",
+    "path": "docker-compose.yml",
+    "sha": "ef71188925c902c36757c9cb96f528099fcf5a75",
+    "size": 2802,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/docker-compose.yml?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/docker-compose.yml",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/ef71188925c902c36757c9cb96f528099fcf5a75",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docker-compose.yml",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/docker-compose.yml?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/ef71188925c902c36757c9cb96f528099fcf5a75",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/docker-compose.yml"
+    }
+  },
+  {
+    "name": "docs",
+    "path": "docs",
+    "sha": "7519f79d88f520fc3b93b46d3dab9e7bcb52c219",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/docs?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/docs",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/7519f79d88f520fc3b93b46d3dab9e7bcb52c219",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/docs?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/7519f79d88f520fc3b93b46d3dab9e7bcb52c219",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/docs"
+    }
+  },
+  {
+    "name": "industry",
+    "path": "industry",
+    "sha": "f7f3f20172b00102197a8aa308d30b92316d62f3",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/industry?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/industry",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/f7f3f20172b00102197a8aa308d30b92316d62f3",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/industry?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/f7f3f20172b00102197a8aa308d30b92316d62f3",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/industry"
+    }
+  },
+  {
+    "name": "modules",
+    "path": "modules",
+    "sha": "8d4e44a2699bbe778e5c5ece59ea3dd97edd93f1",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/modules?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/modules",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/8d4e44a2699bbe778e5c5ece59ea3dd97edd93f1",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/modules?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/8d4e44a2699bbe778e5c5ece59ea3dd97edd93f1",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/modules"
+    }
+  },
+  {
+    "name": "package-lock.json",
+    "path": "package-lock.json",
+    "sha": "88246f825cc2cd39703ed7e5312ce12447b4b13b",
+    "size": 195520,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/package-lock.json?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/package-lock.json",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/88246f825cc2cd39703ed7e5312ce12447b4b13b",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/package-lock.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/package-lock.json?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/88246f825cc2cd39703ed7e5312ce12447b4b13b",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/package-lock.json"
+    }
+  },
+  {
+    "name": "package.json",
+    "path": "package.json",
+    "sha": "8df4d9e256b03d5eb313804d0b56e1c28502c017",
+    "size": 1290,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/package.json?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/package.json",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/8df4d9e256b03d5eb313804d0b56e1c28502c017",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/package.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/package.json?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/8df4d9e256b03d5eb313804d0b56e1c28502c017",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/package.json"
+    }
+  },
+  {
+    "name": "packages",
+    "path": "packages",
+    "sha": "d6801ab3fc24a093c9d3b89873a9c5e811b6c12d",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/packages?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/packages",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/d6801ab3fc24a093c9d3b89873a9c5e811b6c12d",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/packages?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/d6801ab3fc24a093c9d3b89873a9c5e811b6c12d",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/packages"
+    }
+  },
+  {
+    "name": "scripts",
+    "path": "scripts",
+    "sha": "98f97e5c1d06ce06ec23044eb1be9fb26496aeb0",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/scripts?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/scripts",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/98f97e5c1d06ce06ec23044eb1be9fb26496aeb0",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/scripts?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/98f97e5c1d06ce06ec23044eb1be9fb26496aeb0",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/scripts"
+    }
+  },
+  {
+    "name": "site",
+    "path": "site",
+    "sha": "2e66d6de54ef8b4e685742072a397366920e8917",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/site?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/site",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/2e66d6de54ef8b4e685742072a397366920e8917",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/site?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/2e66d6de54ef8b4e685742072a397366920e8917",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/site"
+    }
+  },
+  {
+    "name": "tests",
+    "path": "tests",
+    "sha": "2be1e5d70d989e494830742d0eff23228caf29b5",
+    "size": 0,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/tests?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/tree/main/tests",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/2be1e5d70d989e494830742d0eff23228caf29b5",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/tests?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/trees/2be1e5d70d989e494830742d0eff23228caf29b5",
+      "html": "https://github.com/KKKKhazix/AIHOT/tree/main/tests"
+    }
+  },
+  {
+    "name": "tsconfig.base.json",
+    "path": "tsconfig.base.json",
+    "sha": "f2db1741ac97f01e6f7ee9e8851aeb38b7dc2e96",
+    "size": 478,
+    "url": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/tsconfig.base.json?ref=main",
+    "html_url": "https://github.com/KKKKhazix/AIHOT/blob/main/tsconfig.base.json",
+    "git_url": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/f2db1741ac97f01e6f7ee9e8851aeb38b7dc2e96",
+    "download_url": "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/tsconfig.base.json",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/KKKKhazix/AIHOT/contents/tsconfig.base.json?ref=main",
+      "git": "https://api.github.com/repos/KKKKhazix/AIHOT/git/blobs/f2db1741ac97f01e6f7ee9e8851aeb38b7dc2e96",
+      "html": "https://github.com/KKKKhazix/AIHOT/blob/main/tsconfig.base.json"
+    }
+  }
+]
