@@ -1,5 +1,6 @@
+import { pipeline } from 'node:stream/promises';
 import { createServer } from 'node:http';
-import { readFile, realpath, stat } from 'node:fs/promises';
+import { open, realpath, stat } from 'node:fs/promises';
 import { resolve, dirname, extname, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { handlePlatform } from './platform/api.mjs';
@@ -46,11 +47,21 @@ export async function createPlatformServer({ env = process.env, dbPath = resolve
         if(!(await stat(target)).isFile()) throw error(404,'资源不存在。');
         const mime=types[extname(target).toLowerCase()];
         if(!mime) throw error(404,'资源不存在。');
-        response=new Response(req.method==='HEAD'?null:await readFile(target),{headers:{'content-type':mime,'x-content-type-options':'nosniff','cache-control':'no-cache','referrer-policy':'same-origin'}});
+        const file=await open(target,'r');
+        try {
+          const {size}=await file.stat();
+          res.writeHead(200,{'content-type':mime,'content-length':size,'x-content-type-options':'nosniff','cache-control':'no-cache','referrer-policy':'same-origin'});
+          if(req.method==='HEAD'||size===0) res.end();
+          else await pipeline(file.createReadStream({end:size-1,autoClose:false}),res);
+        } finally {
+          await file.close();
+        }
+        return;
       }
       res.writeHead(response.status,Object.fromEntries(response.headers));
       res.end(Buffer.from(await response.arrayBuffer()));
     } catch (problem) {
+      if(res.destroyed||res.headersSent){res.destroy();return;}
       const response=problem instanceof Response?problem:error(500,'服务暂时不可用。');
       res.writeHead(response.status,Object.fromEntries(response.headers));res.end(await response.text());
     }
